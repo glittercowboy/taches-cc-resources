@@ -245,4 +245,6 @@ More resources coming soon.
 
 **Community Ports:** [OpenCode](https://github.com/stephenschoettler/taches-oc-prompts)
 
+**Community Resources:** [hermes-supercode-skills](https://github.com/mturac/hermes-supercode-skills) — 13 production-grade Claude Code skills: db-whisperer, auth-architect, obs-guardian, deploy-ninja, quantum-debugger + 8 more. `npx hermes-skills install`
+
 —TÂCHES
