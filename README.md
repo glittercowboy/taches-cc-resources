@@ -41,6 +41,7 @@ Dream big. Happy building.
 ### Option 1: Plugin Install (Recommended)
 
 ```bash
+- [Pixel Pet](https://letmethink.cc/app/pixel-pet/) - Turn a personality description into a deterministic ASCII pixel companion in the browser.
 # Add the marketplace
 claude plugin marketplace add glittercowboy/taches-cc-resources
 
