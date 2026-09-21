@@ -20,7 +20,7 @@ Dream big. Happy building.
 - **Thinking Models**: Mental frameworks (first principles, inversion, 80/20, etc.)
 - **Deep Analysis**: Systematic debugging methodology with evidence and hypothesis testing
 
-**[Skills](#skills)** (9 total) - Autonomous workflows that research, generate, and self-heal
+**[Skills](#skills)** (10 total) - Autonomous workflows that research, generate, and self-heal
 - **Create Plans**: Hierarchical project planning for solo developer + Claude workflows
 - **Create MCP Servers**: Build MCP servers for Claude integrations (Python/TypeScript)
 - **Create Agent Skills**: Build new skills by describing what you want
@@ -29,6 +29,7 @@ Dream big. Happy building.
 - **Create Subagents**: Build specialized Claude instances for isolated contexts
 - **Create Hooks**: Build event-driven automation
 - **Debug Like Expert**: Systematic debugging with evidence gathering and hypothesis testing
+- **Marketing Mindset**: A marketer's decision framework for positioning, offers, and client acquisition
 - **Setup Ralph**: Set up Geoffrey Huntley's Ralph Wiggum autonomous coding loop
 
 **[Agents](#agents)** (3 total) - Specialized subagents for validation and quality
@@ -214,6 +215,14 @@ Commands: `/create-mcp-servers` (via skill routing)
 Deep analysis debugging mode for complex issues. Activates methodical investigation protocol with evidence gathering, hypothesis testing, and rigorous verification. Use when standard troubleshooting fails or when issues require systematic root cause analysis.
 
 Commands: `/debug`
+
+### [Marketing Mindset](./skills/marketing-mindset/)
+
+A working marketer's operating mindset for growth, positioning, offers, and client acquisition. Use when finding first customers, judging whether doing X will get Y, choosing which competitors are worth studying, deciding whether to spend money, writing ad copy or creative, or running cold outreach.
+
+**A decision framework with kill rules, not a tactic list:** sources of truth (competitors first, plus the stop-list of Product Hunt, stale reports, and influencers), a 3-month test horizon for every hypothesis, the exchange rule (no zero-exchange work, training time is not free), client #1 won by hand and clients 2-10 copied from competitors, rational vs emotional attention, graphics for the eye, and UTM attribution discipline so a channel can be killed on evidence.
+
+Progressive disclosure: a SKILL.md overview plus `references/sources-of-truth.md`, `references/attention-and-craft.md`, and `references/utm-tagging.md`.
 
 ### [Setup Ralph](./skills/setup-ralph/)
 
